@@ -1,0 +1,24 @@
+name: "Gandi DDNS"
+version: "1.0.0"
+slug: "gandi_ddns"
+description: "Keep a Gandi LiveDNS A record in sync with your public IPv4"
+arch:
+  - aarch64
+  - amd64
+  - armhf
+  - armv7
+  - i386
+startup: application
+boot: auto
+options:
+  gandi_token: ""
+  domain: ""
+  record_name: "@"
+  ttl: 300
+  check_interval: 300
+schema:
+  gandi_token: password
+  domain: str
+  record_name: str
+  ttl: "int(60,)"
+  check_interval: "int(60,)"
